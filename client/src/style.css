@@ -1,0 +1,18 @@
+:root{font-family:Tahoma,Arial,sans-serif;color:#f4f1f1;background:#101010;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#321719,#101010 48%);min-height:100vh}
+main{max-width:960px;margin:auto;padding:20px}
+header{display:flex;align-items:center;gap:12px;margin:8px 0 24px}.logo{width:48px;height:48px;border-radius:14px;background:#a82732;display:grid;place-items:center;font-size:28px;font-weight:bold}
+h1{font-size:23px;margin:0}h2{font-size:19px;margin:0 0 16px}small,.muted,footer{color:#aaa}.live{margin-right:auto;color:#f07878;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+article{background:#1a1a1d;border:1px solid #393033;border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 12px 32px #0005}
+label{display:block;color:#ccc;margin:12px 0 6px;font-size:14px}input{width:100%;padding:12px;border:1px solid #514447;border-radius:10px;background:#111;color:white;font-size:16px;margin-top:6px}
+button{border:0;border-radius:11px;background:#a92735;color:white;padding:13px 16px;font-size:15px;font-weight:bold;width:100%;margin-top:12px;cursor:pointer}
+button.secondary{background:#292326;border:1px solid #594047;text-align:right;margin:5px 0}
+button:active{transform:scale(.99)}.error{background:#512027;border:1px solid #a44;padding:12px;border-radius:10px;margin-bottom:12px}
+.roombar{display:flex;flex-wrap:wrap;gap:15px;justify-content:space-between;background:#211a1c;padding:14px;border-radius:12px;margin-bottom:16px}
+.player{display:flex;justify-content:space-between;border-bottom:1px solid #333;padding:10px 0}.player span:last-child{color:#aaa;font-size:12px}
+.rolecard{background:linear-gradient(145deg,#5b1821,#211719);border:1px solid #b24b55;border-radius:16px;text-align:center;padding:24px;margin-bottom:15px}.rolecard h2{font-size:26px;margin:12px}
+.count{display:flex;align-items:center;justify-content:space-between;gap:12px}.count input{width:90px;margin:0}.count span{flex:1}
+.timer{text-align:center;padding:20px}.timer strong{font-size:44px;color:#ff7777}
+.admin{border-color:#754047}.admin p{color:#bbb}footer{text-align:center;font-size:12px;padding:20px}
+@media(max-width:520px){main{padding:14px}.roombar{font-size:13px}h1{font-size:20px}}
